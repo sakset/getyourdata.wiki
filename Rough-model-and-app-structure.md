@@ -19,9 +19,9 @@ MODELS
  * this way the site can remove the data from the site when the user has finished the request, but leave the original messages between the user and the company intact
 - CompanyStats
  * aggregated information about a company
-   - eg. average time from first request to receiving user's data
-   - average success rate
-   - user rating?
+    - eg. average time from first request to receiving user's data
+    - average success rate
+    - user rating?
  * updated when a request is fulfilled/fails to be fulfilled
  * implemented as a separate model for performance reasons
  
