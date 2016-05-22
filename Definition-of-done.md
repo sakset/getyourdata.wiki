@@ -1,5 +1,3 @@
-**DRAFT**
-
 - All items regarding the task done
 - Peer reviewed
   - Before code is pushed into master branch, create a pull request for team member(s) to review
